@@ -1,0 +1,23 @@
+{
+  "lib\\theme\\theme-api.ts -> ./chunks/dark.css": {
+    "id": "lib\\theme\\theme-api.ts -> ./chunks/dark.css",
+    "files": [
+      "static/css/_app-pages-browser_src_lib_theme_chunks_dark_css.css",
+      "static/chunks/_app-pages-browser_src_lib_theme_chunks_dark_css.js"
+    ]
+  },
+  "lib\\theme\\theme-api.ts -> ./chunks/high-contrast.css": {
+    "id": "lib\\theme\\theme-api.ts -> ./chunks/high-contrast.css",
+    "files": [
+      "static/css/_app-pages-browser_src_lib_theme_chunks_high-contrast_css.css",
+      "static/chunks/_app-pages-browser_src_lib_theme_chunks_high-contrast_css.js"
+    ]
+  },
+  "lib\\theme\\theme-api.ts -> ./chunks/light.css": {
+    "id": "lib\\theme\\theme-api.ts -> ./chunks/light.css",
+    "files": [
+      "static/css/_app-pages-browser_src_lib_theme_chunks_light_css.css",
+      "static/chunks/_app-pages-browser_src_lib_theme_chunks_light_css.js"
+    ]
+  }
+}

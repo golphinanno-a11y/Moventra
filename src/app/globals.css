@@ -1,0 +1,866 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ==========================================================================
+   THEME DESIGN TOKENS (Dark / Light / High-Contrast / System)
+   ========================================================================== */
+
+:root,
+html[data-theme="dark"],
+html[data-resolved-theme="dark"] {
+  --bg-primary: #080808;
+  --bg-secondary: #121212;
+  --bg-surface: #1A1A1A;
+  --bg-surface-raised: #242424;
+  --border-subtle: #262626;
+  --border-primary: #303030;
+  --border-hover: #E50914;
+  --text-primary: #FFFFFF;
+  --text-secondary: #B3B3B3;
+  --text-muted: #8C8C8C;
+  --accent-primary: #E50914;
+  --accent-secondary: #B20710;
+  --accent-hover: #FF3030;
+  --focus-ring: #E50914;
+  --shadow-surface: 0 10px 30px -10px rgba(0, 0, 0, 0.7);
+  color-scheme: dark;
+}
+
+/* Light Theme - Modern, Accessible, High Readability */
+html[data-theme="light"],
+html[data-resolved-theme="light"] {
+  --bg-primary: #F8FAFC;
+  --bg-secondary: #FFFFFF;
+  --bg-surface: #FFFFFF;
+  --bg-surface-raised: #F1F5F9;
+  --border-subtle: #E2E8F0;
+  --border-primary: #CBD5E1;
+  --border-hover: #E50914;
+  --text-primary: #0F172A;
+  --text-secondary: #334155;
+  --text-muted: #64748B;
+  --accent-primary: #E50914;
+  --accent-secondary: #B20710;
+  --accent-hover: #DC2626;
+  --focus-ring: #E50914;
+  --shadow-surface: 0 4px 20px -2px rgba(0, 0, 0, 0.08);
+  color-scheme: light;
+}
+
+/* High Contrast Theme - WCAG AAA Accessible */
+html[data-theme="high-contrast"],
+html[data-resolved-theme="high-contrast"] {
+  --bg-primary: #000000;
+  --bg-secondary: #000000;
+  --bg-surface: #000000;
+  --bg-surface-raised: #111111;
+  --border-subtle: #FFFFFF;
+  --border-primary: #FFFFFF;
+  --border-hover: #FFFF00;
+  --text-primary: #FFFFFF;
+  --text-secondary: #FFFFFF;
+  --text-muted: #FFFFFF;
+  --accent-primary: #FFFF00;
+  --accent-secondary: #00FFFF;
+  --accent-hover: #FFFF33;
+  --focus-ring: #FFFF00;
+  --shadow-surface: none;
+  color-scheme: dark;
+}
+
+/* System (Auto) - Inherits OS Scheme */
+html[data-theme="auto"] {
+  color-scheme: light dark;
+}
+
+/* ==========================================================================
+   GLOBAL BASE STYLING
+   ========================================================================== */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  overflow-x: hidden;
+  transition: background-color 320ms cubic-bezier(0.22, 1, 0.36, 1), color 260ms ease;
+}
+
+/* Accessible focus visible outlines */
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+/* ==========================================================================
+   LIGHT THEME COMPONENT OVERRIDES
+   ========================================================================== */
+
+html[data-resolved-theme="light"] body {
+  background-color: var(--bg-primary) !important;
+  color: var(--text-primary) !important;
+}
+
+/* Header & Navigation Bar in Light Mode */
+html[data-resolved-theme="light"] header {
+  background-color: rgba(255, 255, 255, 0.96) !important;
+  border-bottom-color: #E2E8F0 !important;
+  box-shadow: 0 1px 4px 0 rgba(15, 23, 42, 0.06) !important;
+  color: #0F172A !important;
+}
+
+html[data-resolved-theme="light"] header span.text-white,
+html[data-resolved-theme="light"] header button.text-white,
+html[data-resolved-theme="light"] header a.text-white {
+  color: #0F172A !important;
+}
+
+html[data-resolved-theme="light"] header .text-white\/90,
+html[data-resolved-theme="light"] header .text-slate-200 {
+  color: #334155 !important;
+}
+
+html[data-resolved-theme="light"] header .hover\:bg-\[\#252525\]:hover {
+  background-color: #F1F5F9 !important;
+}
+
+html[data-resolved-theme="light"] header svg.fill-white {
+  fill: #0F172A !important;
+  color: #0F172A !important;
+}
+
+/* Dark Surfaces, Cards & Elevated Containers -> Crisp Light Surfaces */
+html[data-resolved-theme="light"] .bg-\[\#080808\],
+html[data-resolved-theme="light"] .bg-\[\#0a0a0a\],
+html[data-resolved-theme="light"] .bg-\[\#0c0c0c\],
+html[data-resolved-theme="light"] .bg-\[\#0d0d0d\],
+html[data-resolved-theme="light"] .bg-\[\#0d101d\],
+html[data-resolved-theme="light"] .bg-\[\#101010\],
+html[data-resolved-theme="light"] .bg-\[\#121212\],
+html[data-resolved-theme="light"] .bg-\[\#121212\]\/90,
+html[data-resolved-theme="light"] .bg-\[\#121212\]\/95,
+html[data-resolved-theme="light"] .bg-\[\#121212\]\/98,
+html[data-resolved-theme="light"] .bg-\[\#141414\],
+html[data-resolved-theme="light"] .bg-\[\#151515\],
+html[data-resolved-theme="light"] .bg-\[\#161616\],
+html[data-resolved-theme="light"] .bg-\[\#181818\],
+html[data-resolved-theme="light"] .bg-\[\#1A1A1A\],
+html[data-resolved-theme="light"] .bg-cine-950,
+html[data-resolved-theme="light"] .bg-cine-950\/80,
+html[data-resolved-theme="light"] .bg-cine-950\/90,
+html[data-resolved-theme="light"] .bg-cine-950\/95,
+html[data-resolved-theme="light"] .bg-cine-900,
+html[data-resolved-theme="light"] .bg-cine-900\/60,
+html[data-resolved-theme="light"] .bg-cine-900\/80,
+html[data-resolved-theme="light"] .bg-cine-900\/90,
+html[data-resolved-theme="light"] .bg-slate-900,
+html[data-resolved-theme="light"] .bg-slate-950,
+html[data-resolved-theme="light"] .bg-zinc-900,
+html[data-resolved-theme="light"] .bg-zinc-950 {
+  background-color: #FFFFFF !important;
+  border-color: #CBD5E1 !important;
+}
+
+html[data-resolved-theme="light"] article,
+html[data-resolved-theme="light"] .bg-cine-800,
+html[data-resolved-theme="light"] .bg-cine-800\/90,
+html[data-resolved-theme="light"] .bg-cine-850,
+html[data-resolved-theme="light"] .bg-cine-850\/70,
+html[data-resolved-theme="light"] .bg-cine-850\/80,
+html[data-resolved-theme="light"] .bg-cine-850\/90 {
+  background-color: #FFFFFF !important;
+  border-color: #E2E8F0 !important;
+  box-shadow: 0 4px 16px -2px rgba(15, 23, 42, 0.06) !important;
+}
+
+html[data-resolved-theme="light"] .bg-card-gradient,
+html[data-resolved-theme="light"] .bg-gradient-to-br.from-cine-900,
+html[data-resolved-theme="light"] .bg-gradient-to-br.from-cine-900\/90 {
+  background-image: linear-gradient(180deg, #FFFFFF 0%, #F8FAFC 100%) !important;
+  background-color: #FFFFFF !important;
+  border-color: #CBD5E1 !important;
+  box-shadow: 0 6px 22px -4px rgba(15, 23, 42, 0.08) !important;
+}
+
+html[data-resolved-theme="light"] .bg-\[\#222222\],
+html[data-resolved-theme="light"] .bg-\[\#242424\],
+html[data-resolved-theme="light"] .bg-\[\#252525\],
+html[data-resolved-theme="light"] .bg-\[\#2F2F2F\],
+html[data-resolved-theme="light"] .bg-cine-700,
+html[data-resolved-theme="light"] .bg-white\/5,
+html[data-resolved-theme="light"] .bg-white\/10,
+html[data-resolved-theme="light"] .bg-black\/30,
+html[data-resolved-theme="light"] .bg-black\/40,
+html[data-resolved-theme="light"] .bg-black\/45,
+html[data-resolved-theme="light"] .bg-black\/50,
+html[data-resolved-theme="light"] .bg-black\/60,
+html[data-resolved-theme="light"] .bg-black\/70 {
+  background-color: #F1F5F9 !important;
+  color: #0F172A !important;
+  border-color: #CBD5E1 !important;
+}
+
+/* Hover States for Light Buttons & Interactive Surface Rows */
+html[data-resolved-theme="light"] .hover\:bg-white\/5:hover,
+html[data-resolved-theme="light"] .hover\:bg-white\/10:hover,
+html[data-resolved-theme="light"] .hover\:bg-\[\#252525\]:hover,
+html[data-resolved-theme="light"] .hover\:bg-\[\#2F2F2F\]:hover,
+html[data-resolved-theme="light"] .hover\:bg-cine-800:hover,
+html[data-resolved-theme="light"] .hover\:bg-cine-700:hover {
+  background-color: #E2E8F0 !important;
+}
+
+/* Inputs, Search Bars, Selects & Textareas in Light Mode */
+html[data-resolved-theme="light"] input[type="text"],
+html[data-resolved-theme="light"] input[type="search"],
+html[data-resolved-theme="light"] input[type="email"],
+html[data-resolved-theme="light"] input[type="number"],
+html[data-resolved-theme="light"] select,
+html[data-resolved-theme="light"] textarea {
+  background-color: #FFFFFF !important;
+  border-color: #CBD5E1 !important;
+  color: #0F172A !important;
+}
+
+html[data-resolved-theme="light"] option,
+html[data-resolved-theme="light"] option.bg-cine-900 {
+  background-color: #FFFFFF !important;
+  color: #0F172A !important;
+}
+
+html[data-resolved-theme="light"] input::placeholder,
+html[data-resolved-theme="light"] textarea::placeholder {
+  color: #64748B !important;
+}
+
+/* Borders & Dividers in Light Mode */
+html[data-resolved-theme="light"] .border-\[\#202020\],
+html[data-resolved-theme="light"] .border-\[\#252525\],
+html[data-resolved-theme="light"] .border-\[\#262626\],
+html[data-resolved-theme="light"] .border-\[\#2B2B2B\],
+html[data-resolved-theme="light"] .border-\[\#303030\],
+html[data-resolved-theme="light"] .border-\[\#313131\],
+html[data-resolved-theme="light"] .border-cine-border,
+html[data-resolved-theme="light"] .border-cine-border\/50,
+html[data-resolved-theme="light"] .border-cine-border\/60,
+html[data-resolved-theme="light"] .border-cine-border\/70,
+html[data-resolved-theme="light"] .border-cine-border\/80,
+html[data-resolved-theme="light"] .border-cine-border\/90,
+html[data-resolved-theme="light"] .border-white\/5,
+html[data-resolved-theme="light"] .border-white\/10,
+html[data-resolved-theme="light"] .border-white\/15,
+html[data-resolved-theme="light"] .border-white\/20,
+html[data-resolved-theme="light"] .border-white\/25,
+html[data-resolved-theme="light"] .border-zinc-700,
+html[data-resolved-theme="light"] .border-zinc-800,
+html[data-resolved-theme="light"] .border-slate-700 {
+  border-color: #CBD5E1 !important;
+}
+
+html[data-resolved-theme="light"] .divide-\[\#2B2B2B\] > :not([hidden]) ~ :not([hidden]),
+html[data-resolved-theme="light"] .divide-white\/10 > :not([hidden]) ~ :not([hidden]) {
+  border-color: #E2E8F0 !important;
+}
+
+/* Primary Typography, Headings & Secondary Copy in Light Mode */
+html[data-resolved-theme="light"] h1,
+html[data-resolved-theme="light"] h2,
+html[data-resolved-theme="light"] h3,
+html[data-resolved-theme="light"] h4,
+html[data-resolved-theme="light"] .text-white,
+html[data-resolved-theme="light"] .text-white\/95,
+html[data-resolved-theme="light"] .text-white\/90,
+html[data-resolved-theme="light"] .text-white\/85,
+html[data-resolved-theme="light"] .text-white\/80,
+html[data-resolved-theme="light"] .text-white\/75,
+html[data-resolved-theme="light"] .text-white\/70,
+html[data-resolved-theme="light"] .text-white\/65,
+html[data-resolved-theme="light"] .text-white\/60,
+html[data-resolved-theme="light"] .text-slate-100,
+html[data-resolved-theme="light"] .text-slate-200,
+html[data-resolved-theme="light"] .hover\:text-white:hover {
+  color: #0F172A !important;
+}
+
+/* Actor profile names stay white regardless of the active site theme. */
+.actor-profile-name,
+html[data-theme="light"] body .actor-profile-name,
+html[data-resolved-theme="light"] body .actor-profile-name {
+  color: #FFFFFF !important;
+}
+
+html[data-resolved-theme="light"] .text-\[\#B3B3B3\],
+html[data-resolved-theme="light"] .text-slate-300,
+html[data-resolved-theme="light"] .text-zinc-200,
+html[data-resolved-theme="light"] .text-zinc-300 {
+  color: #334155 !important;
+}
+
+html[data-resolved-theme="light"] .text-\[\#8C8C8C\],
+html[data-resolved-theme="light"] .text-slate-400,
+html[data-resolved-theme="light"] .text-slate-500,
+html[data-resolved-theme="light"] .text-zinc-400,
+html[data-resolved-theme="light"] .text-zinc-500 {
+  color: #475569 !important;
+}
+
+html[data-theme="light"] .movie-details-meta > span.text-white,
+html[data-resolved-theme="light"] .movie-details-meta > span.text-white {
+  color: #0F172A !important;
+}
+
+html[data-theme="light"] .movie-details-meta > span svg:not(.text-amber-300),
+html[data-resolved-theme="light"] .movie-details-meta > span svg:not(.text-amber-300) {
+  color: #475569 !important;
+}
+
+/* Accent Text & Icons calibrated for WCAG AA readability on light backgrounds */
+html[data-resolved-theme="light"] .text-\[\#FF3030\] {
+  color: #DC2626 !important;
+}
+
+html[data-resolved-theme="light"] .text-amber-300,
+html[data-resolved-theme="light"] .text-amber-200,
+html[data-resolved-theme="light"] .text-amber-400,
+html[data-resolved-theme="light"] .text-cine-accent-gold {
+  color: #B45309 !important;
+}
+
+html[data-resolved-theme="light"] svg.fill-amber-300 {
+  fill: #D97706 !important;
+  color: #D97706 !important;
+}
+
+html[data-resolved-theme="light"] .text-emerald-200,
+html[data-resolved-theme="light"] .text-emerald-300,
+html[data-resolved-theme="light"] .text-emerald-400 {
+  color: #047857 !important;
+}
+
+html[data-resolved-theme="light"] .text-cyan-300,
+html[data-resolved-theme="light"] .text-cyan-400,
+html[data-resolved-theme="light"] .text-sky-300 {
+  color: #0E7490 !important;
+}
+
+html[data-resolved-theme="light"] .text-purple-300,
+html[data-resolved-theme="light"] .text-purple-400 {
+  color: #7E22CE !important;
+}
+
+html[data-resolved-theme="light"] .text-rose-100,
+html[data-resolved-theme="light"] .text-rose-200,
+html[data-resolved-theme="light"] .text-rose-300 {
+  color: #BE123C !important;
+}
+
+/* Interactive Card Hover in Light Mode */
+html[data-resolved-theme="light"] article:hover,
+html[data-resolved-theme="light"] .hover\:border-\[\#E50914\]:hover {
+  border-color: #E50914 !important;
+  box-shadow: 0 10px 25px -4px rgba(229, 9, 20, 0.14) !important;
+}
+
+/* Footer in Light Mode */
+html[data-resolved-theme="light"] body footer,
+html[data-resolved-theme="light"] footer.bg-\[\#080808\] {
+  background-color: #F1F5F9 !important;
+  border-top-color: #CBD5E1 !important;
+  color: #334155 !important;
+}
+
+html[data-resolved-theme="light"] footer span.text-white,
+html[data-resolved-theme="light"] footer h4 {
+  color: #0F172A !important;
+}
+
+/* Non-cinema Modals & Dialogs in Light Mode */
+html[data-resolved-theme="light"] [role="dialog"]:not([data-cinema-surface="dark"]) {
+  background-color: #FFFFFF !important;
+  border-color: #CBD5E1 !important;
+  color: #0F172A !important;
+}
+
+/* Solid Accent Buttons & Badges keep crisp white text/icons in Light Mode */
+html[data-resolved-theme="light"] .bg-\[\#E50914\],
+html[data-resolved-theme="light"] .bg-\[\#B20710\],
+html[data-resolved-theme="light"] .bg-cine-accent-purple,
+html[data-resolved-theme="light"] .bg-rose-600,
+html[data-resolved-theme="light"] .bg-red-600,
+html[data-resolved-theme="light"] .bg-emerald-600,
+html[data-resolved-theme="light"] button.bg-gradient-to-r,
+html[data-resolved-theme="light"] a.bg-gradient-to-r,
+html[data-resolved-theme="light"] .hover\:bg-\[\#E50914\]:hover,
+html[data-resolved-theme="light"] .hover\:bg-\[\#FF3030\]:hover {
+  color: #FFFFFF !important;
+}
+
+html[data-resolved-theme="light"] .bg-\[\#E50914\] *,
+html[data-resolved-theme="light"] .bg-\[\#B20710\] *,
+html[data-resolved-theme="light"] .bg-cine-accent-purple *,
+html[data-resolved-theme="light"] button.bg-gradient-to-r *,
+html[data-resolved-theme="light"] a.bg-gradient-to-r *,
+html[data-resolved-theme="light"] .hover\:bg-\[\#E50914\]:hover *,
+html[data-resolved-theme="light"] .hover\:bg-\[\#FF3030\]:hover * {
+  color: #FFFFFF !important;
+}
+
+/* Movie Details Page, Hero & Photographic Cinema Overlays preserve dark canvas + white legibility */
+[data-theme-override="dark"] {
+  --bg-primary: #080808;
+  --bg-secondary: #121212;
+  --bg-surface: #1A1A1A;
+  --text-primary: #FFFFFF;
+  color-scheme: dark;
+}
+
+html[data-resolved-theme="light"] [data-theme-override="dark"],
+html[data-resolved-theme="light"] article[data-theme-override="dark"] {
+  background-color: #080808 !important;
+  border-color: #303030 !important;
+  color: #FFFFFF !important;
+}
+
+html[data-resolved-theme="light"] [data-cinema-surface="dark"] {
+  background-color: #080808 !important;
+  color: #FFFFFF !important;
+}
+
+html[data-resolved-theme="light"] [data-theme-override="dark"] .bg-\[\#121212\],
+html[data-resolved-theme="light"] [data-theme-override="dark"] .bg-\[\#1A1A1A\],
+html[data-resolved-theme="light"] [data-cinema-surface="dark"] .bg-\[\#121212\] {
+  background-color: #1A1A1A !important;
+  border-color: #303030 !important;
+  color: #FFFFFF !important;
+}
+
+html[data-resolved-theme="light"] [data-cinema-surface="dark"] .bg-cine-950\/75,
+html[data-resolved-theme="light"] [data-cinema-surface="dark"] .bg-cine-950\/80,
+html[data-resolved-theme="light"] [data-cinema-surface="dark"] .bg-cine-950\/85,
+html[data-resolved-theme="light"] [data-cinema-surface="dark"] .bg-cine-950\/90,
+html[data-resolved-theme="light"] [data-cinema-surface="dark"] .bg-\[\#080808\]\/80,
+html[data-resolved-theme="light"] [data-cinema-surface="dark"] .bg-\[\#080808\]\/85,
+html[data-resolved-theme="light"] [data-cinema-surface="dark"] .bg-\[\#080808\]\/90,
+html[data-resolved-theme="light"] [data-cinema-surface="dark"] .bg-black\/65,
+html[data-resolved-theme="light"] [data-cinema-surface="dark"] .bg-black\/75,
+html[data-resolved-theme="light"] [data-cinema-surface="dark"] .bg-black\/80 {
+  background-color: rgba(8, 8, 12, 0.82) !important;
+  border-color: rgba(255, 255, 255, 0.2) !important;
+  color: #FFFFFF !important;
+}
+
+html[data-resolved-theme="light"] [data-theme-override="dark"] h1,
+html[data-resolved-theme="light"] [data-theme-override="dark"] h2,
+html[data-resolved-theme="light"] [data-theme-override="dark"] h3,
+html[data-resolved-theme="light"] [data-theme-override="dark"] h4,
+html[data-resolved-theme="light"] [data-theme-override="dark"] .text-white,
+html[data-resolved-theme="light"] [data-theme-override="dark"] .text-slate-100,
+html[data-resolved-theme="light"] [data-theme-override="dark"] .text-slate-200,
+html[data-resolved-theme="light"] [data-cinema-surface="dark"] h1,
+html[data-resolved-theme="light"] [data-cinema-surface="dark"] h2,
+html[data-resolved-theme="light"] [data-cinema-surface="dark"] h3,
+html[data-resolved-theme="light"] [data-cinema-surface="dark"] h4,
+html[data-resolved-theme="light"] [data-cinema-surface="dark"] .text-white,
+html[data-resolved-theme="light"] [data-cinema-surface="dark"] .text-white\/95,
+html[data-resolved-theme="light"] [data-cinema-surface="dark"] .text-white\/90,
+html[data-resolved-theme="light"] [data-cinema-surface="dark"] .text-slate-100,
+html[data-resolved-theme="light"] [data-cinema-surface="dark"] .text-slate-200 {
+  color: #FFFFFF !important;
+}
+
+html[data-resolved-theme="light"] [data-cinema-surface="dark"] .text-slate-300,
+html[data-resolved-theme="light"] [data-cinema-surface="dark"] .text-zinc-200,
+html[data-resolved-theme="light"] [data-cinema-surface="dark"] .text-zinc-400,
+html[data-resolved-theme="light"] [data-cinema-surface="dark"] .text-\[\#B3B3B3\] {
+  color: #E2E8F0 !important;
+}
+
+html[data-resolved-theme="light"] [data-cinema-surface="dark"] .text-\[\#FF3030\] {
+  color: #FF4D4D !important;
+}
+
+html[data-resolved-theme="light"] [data-cinema-surface="dark"] .text-amber-300,
+html[data-resolved-theme="light"] [data-cinema-surface="dark"] .text-cine-accent-gold {
+  color: #FCD34D !important;
+}
+
+html[data-resolved-theme="light"] [data-cinema-surface="dark"] svg.fill-amber-300 {
+  fill: #FCD34D !important;
+  color: #FCD34D !important;
+}
+
+html[data-resolved-theme="light"] .cinematic-hero-stage h1,
+html[data-resolved-theme="light"] .cinematic-hero-stage h2,
+html[data-resolved-theme="light"] .cinematic-hero-stage .text-white,
+html[data-resolved-theme="light"] .cinematic-hero-stage .text-white\/95,
+html[data-resolved-theme="light"] .cinematic-hero-stage .text-white\/90,
+html[data-resolved-theme="light"] .cinematic-hero-stage .text-white\/85,
+html[data-resolved-theme="light"] .cinematic-hero-stage .text-white\/80,
+html[data-resolved-theme="light"] .cinematic-hero-stage .text-white\/75,
+html[data-resolved-theme="light"] .cinematic-hero-stage .text-white\/70 {
+  color: #FFFFFF !important;
+}
+
+html[data-resolved-theme="light"] .cinematic-hero-stage .text-amber-300 {
+  color: #FCD34D !important;
+}
+
+html[data-resolved-theme="light"] .cinematic-hero-stage .bg-black\/45,
+html[data-resolved-theme="light"] .cinematic-hero-stage .bg-black\/50,
+html[data-resolved-theme="light"] .cinematic-hero-stage .bg-black\/55,
+html[data-resolved-theme="light"] .cinematic-hero-stage .bg-black\/65 {
+  background-color: rgba(8, 8, 12, 0.58) !important;
+  border-color: rgba(255, 255, 255, 0.22) !important;
+  color: #FFFFFF !important;
+}
+
+/* Light-surface metadata pills & glass controls inside Heroes in Light Theme keep crisp black letters */
+html[data-resolved-theme="light"] .cinematic-hero-stage .bg-black\/40,
+html[data-resolved-theme="light"] .cinematic-hero-stage .bg-black\/40 *,
+html[data-resolved-theme="light"] .cinematic-hero-stage .bg-white\/10,
+html[data-resolved-theme="light"] .cinematic-hero-stage .bg-white\/10 *,
+html[data-resolved-theme="light"] [data-theme-override="dark"] .movie-details-meta > span,
+html[data-resolved-theme="light"] [data-theme-override="dark"] .movie-details-meta > span svg:not(.fill-amber-300),
+html[data-resolved-theme="light"] [data-theme-override="dark"] .bg-cine-950\/80,
+html[data-resolved-theme="light"] [data-theme-override="dark"] .bg-cine-950\/80 *,
+html[data-resolved-theme="light"] [data-theme-override="dark"] .bg-white\/10,
+html[data-resolved-theme="light"] [data-theme-override="dark"] .bg-white\/10 * {
+  color: #000000 !important;
+}
+
+/* ==========================================================================
+   HIGH CONTRAST THEME (WCAG AAA 21:1 Contrast)
+   ========================================================================== */
+
+html[data-resolved-theme="high-contrast"] body {
+  background-color: #000000 !important;
+  color: #FFFFFF !important;
+}
+
+html[data-resolved-theme="high-contrast"] header,
+html[data-resolved-theme="high-contrast"] footer,
+html[data-resolved-theme="high-contrast"] article,
+html[data-resolved-theme="high-contrast"] section,
+html[data-resolved-theme="high-contrast"] [role="dialog"],
+html[data-resolved-theme="high-contrast"] div[class*="bg-"] {
+  background-color: #000000 !important;
+  border-color: #FFFFFF !important;
+  color: #FFFFFF !important;
+}
+
+html[data-resolved-theme="high-contrast"] article {
+  border-color: #FFFFFF !important;
+  box-shadow: inset 0 0 0 1px #FFFFFF !important;
+}
+
+html[data-resolved-theme="high-contrast"] article:hover {
+  border-color: #FFFF00 !important;
+  box-shadow: inset 0 0 0 2px #FFFF00 !important;
+}
+
+html[data-resolved-theme="high-contrast"] .text-\[\#B3B3B3\],
+html[data-resolved-theme="high-contrast"] .text-\[\#8C8C8C\],
+html[data-resolved-theme="high-contrast"] .text-slate-300,
+html[data-resolved-theme="high-contrast"] .text-slate-400 {
+  color: #FFFFFF !important;
+}
+
+html[data-resolved-theme="high-contrast"] button,
+html[data-resolved-theme="high-contrast"] a {
+  border-color: #FFFFFF !important;
+}
+
+html[data-resolved-theme="high-contrast"] button:hover,
+html[data-resolved-theme="high-contrast"] a:hover {
+  border-color: #FFFF00 !important;
+  color: #FFFF00 !important;
+}
+
+html[data-resolved-theme="high-contrast"] :focus-visible {
+  outline: 3px solid #FFFF00 !important;
+  outline-offset: 3px !important;
+}
+
+html[data-resolved-theme="high-contrast"] svg.fill-\[\#FF3030\],
+html[data-resolved-theme="high-contrast"] .text-\[\#FF3030\] {
+  fill: #FFFF00 !important;
+  color: #FFFF00 !important;
+}
+
+/* ==========================================================================
+   CUSTOM CINEMA SCROLLBARS
+   ========================================================================== */
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-primary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-primary);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-primary);
+}
+
+/* ==========================================================================
+   ANIMATIONS & PERFORMANCE POLISH
+   ========================================================================== */
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.skeleton-shimmer {
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.03) 0%,
+    rgba(229, 9, 20, 0.08) 50%,
+    rgba(255, 255, 255, 0.03) 100%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.8s ease-in-out infinite;
+}
+
+html[data-resolved-theme="light"] .skeleton-shimmer {
+  background: linear-gradient(
+    90deg,
+    rgba(0, 0, 0, 0.04) 0%,
+    rgba(229, 9, 20, 0.08) 50%,
+    rgba(0, 0, 0, 0.04) 100%
+  );
+  background-size: 200% 100%;
+}
+
+@keyframes heartbeat {
+  0% {
+    transform: scale(1);
+  }
+  14% {
+    transform: scale(1.35);
+  }
+  28% {
+    transform: scale(1);
+  }
+  42% {
+    transform: scale(1.25);
+  }
+  70% {
+    transform: scale(1);
+  }
+}
+
+.heartbeat-active {
+  animation: heartbeat 0.75s ease-in-out;
+}
+
+/* 35mm Infinite Film Strip Continuous Animation */
+@keyframes infinite-film-scroll {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-infinite-film {
+  display: flex;
+  width: max-content;
+  animation: infinite-film-scroll 45s linear infinite;
+  will-change: transform;
+}
+
+.animate-infinite-film:hover {
+  animation-play-state: paused;
+}
+
+@keyframes film-sprockets-scroll {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-film-sprockets {
+  display: flex;
+  width: max-content;
+  animation: film-sprockets-scroll 45s linear infinite;
+}
+
+.group:hover .animate-film-sprockets {
+  animation-play-state: paused;
+}
+
+/* ==========================================================================
+   CINEMATIC HERO ATMOSPHERIC ANIMATIONS
+   ========================================================================== */
+
+@keyframes heroLightRaySweepA {
+  0%,
+  100% {
+    transform: translate3d(-4%, -2%, 0) rotate(22deg) scaleX(1);
+    opacity: 0.55;
+  }
+  50% {
+    transform: translate3d(7%, 2%, 0) rotate(25deg) scaleX(1.12);
+    opacity: 0.9;
+  }
+}
+
+@keyframes heroLightRaySweepB {
+  0%,
+  100% {
+    transform: translate3d(4%, 0, 0) rotate(26deg);
+    opacity: 0.45;
+  }
+  50% {
+    transform: translate3d(-6%, 3%, 0) rotate(23deg);
+    opacity: 0.85;
+  }
+}
+
+@keyframes heroLightRaySweepC {
+  0%,
+  100% {
+    transform: translate3d(0, -3%, 0) rotate(-18deg);
+    opacity: 0.4;
+  }
+  50% {
+    transform: translate3d(-5%, 2%, 0) rotate(-15deg);
+    opacity: 0.78;
+  }
+}
+
+@keyframes heroSmokeDriftA {
+  0%,
+  100% {
+    transform: translate3d(-4%, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(5%, -4%, 0) scale(1.06);
+  }
+}
+
+@keyframes heroSmokeDriftB {
+  0%,
+  100% {
+    transform: translate3d(4%, 2%, 0) scale(1.04);
+  }
+  50% {
+    transform: translate3d(-5%, -3%, 0) scale(0.98);
+  }
+}
+
+@keyframes heroDustFloat {
+  0% {
+    transform: translate3d(0, 12px, 0) scale(0.85);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.75;
+  }
+  80% {
+    opacity: 0.6;
+  }
+  100% {
+    transform: translate3d(18px, -78px, 0) scale(1.1);
+    opacity: 0;
+  }
+}
+
+@keyframes heroTitleBreath {
+  0%,
+  100% {
+    filter: drop-shadow(0 0 12px rgba(var(--hero-glow-rgb, 229, 9, 20), 0.25));
+  }
+  50% {
+    filter: drop-shadow(0 0 24px rgba(var(--hero-glow-rgb, 229, 9, 20), 0.48));
+  }
+}
+
+@keyframes heroProgressFill {
+  0% {
+    transform: scaleX(0);
+  }
+  100% {
+    transform: scaleX(1);
+  }
+}
+
+.hero-light-ray-a {
+  animation: heroLightRaySweepA 14s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+.hero-light-ray-b {
+  animation: heroLightRaySweepB 18s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+.hero-light-ray-c {
+  animation: heroLightRaySweepC 16s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+.hero-smoke-drift-a {
+  animation: heroSmokeDriftA 22s ease-in-out infinite;
+  will-change: transform;
+}
+
+.hero-smoke-drift-b {
+  animation: heroSmokeDriftB 26s ease-in-out infinite;
+  will-change: transform;
+}
+
+.hero-dust-particle {
+  animation-name: heroDustFloat;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  will-change: transform, opacity;
+}
+
+.hero-title-living-glow {
+  animation: heroTitleBreath 4.5s ease-in-out infinite;
+}
+
+.hero-progress-fill {
+  animation-name: heroProgressFill;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards;
+  will-change: transform;
+}
+
+.cv-below-fold {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 420px;
+}
+
+/* Accessibility: respect user preferences for reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

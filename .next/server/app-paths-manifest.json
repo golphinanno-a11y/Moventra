@@ -1,0 +1,11 @@
+{
+  "/api/images/signed/route": "app/api/images/signed/route.js",
+  "/api/watchlist/route": "app/api/watchlist/route.js",
+  "/api/movies/[slug]/reviews/events/route": "app/api/movies/[slug]/reviews/events/route.js",
+  "/api/telemetry/route": "app/api/telemetry/route.js",
+  "/api/reviews/session/route": "app/api/reviews/session/route.js",
+  "/[locale]/page": "app/[locale]/page.js",
+  "/[locale]/watchlist/page": "app/[locale]/watchlist/page.js",
+  "/[locale]/movies/[slug]/page": "app/[locale]/movies/[slug]/page.js",
+  "/[locale]/actors/[slug]/page": "app/[locale]/actors/[slug]/page.js"
+}

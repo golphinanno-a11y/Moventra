@@ -1,0 +1,72 @@
+/*
+ * ATTENTION: An "eval-source-map" devtool has been used.
+ * This devtool is neither made for production nor for readable output files.
+ * It uses "eval()" calls to create a separate source file with attached SourceMaps in the browser devtools.
+ * If you are trying to read the output file, select a different devtool (https://webpack.js.org/configuration/devtool/)
+ * or disable the default devtool with "devtool: false".
+ * If you are looking for production-ready output files, see mode: "production" (https://webpack.js.org/configuration/mode/).
+ */
+(self["webpackChunk_N_E"] = self["webpackChunk_N_E"] || []).push([["app/layout"],{
+
+/***/ "(app-pages-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-client-entry-loader.js?modules=%7B%22request%22%3A%22C%3A%5C%5CUsers%5C%5CGolphin%20Anno%5C%5COneDrive%5C%5CDesktop%5C%5Chackthon%5C%5Cproject%201%5C%5Csrc%5C%5Capp%5C%5Cglobals.css%22%2C%22ids%22%3A%5B%5D%7D&modules=%7B%22request%22%3A%22C%3A%5C%5CUsers%5C%5CGolphin%20Anno%5C%5COneDrive%5C%5CDesktop%5C%5Chackthon%5C%5Cproject%201%5C%5Csrc%5C%5Clib%5C%5Ctheme%5C%5Cchunks%5C%5Cdark.css%22%2C%22ids%22%3A%5B%5D%7D&modules=%7B%22request%22%3A%22C%3A%5C%5CUsers%5C%5CGolphin%20Anno%5C%5COneDrive%5C%5CDesktop%5C%5Chackthon%5C%5Cproject%201%5C%5Csrc%5C%5Clib%5C%5Ctheme%5C%5Cchunks%5C%5Chigh-contrast.css%22%2C%22ids%22%3A%5B%5D%7D&modules=%7B%22request%22%3A%22C%3A%5C%5CUsers%5C%5CGolphin%20Anno%5C%5COneDrive%5C%5CDesktop%5C%5Chackthon%5C%5Cproject%201%5C%5Csrc%5C%5Clib%5C%5Ctheme%5C%5Cchunks%5C%5Clight.css%22%2C%22ids%22%3A%5B%5D%7D&server=false!":
+/*!*****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** ./node_modules/next/dist/build/webpack/loaders/next-flight-client-entry-loader.js?modules=%7B%22request%22%3A%22C%3A%5C%5CUsers%5C%5CGolphin%20Anno%5C%5COneDrive%5C%5CDesktop%5C%5Chackthon%5C%5Cproject%201%5C%5Csrc%5C%5Capp%5C%5Cglobals.css%22%2C%22ids%22%3A%5B%5D%7D&modules=%7B%22request%22%3A%22C%3A%5C%5CUsers%5C%5CGolphin%20Anno%5C%5COneDrive%5C%5CDesktop%5C%5Chackthon%5C%5Cproject%201%5C%5Csrc%5C%5Clib%5C%5Ctheme%5C%5Cchunks%5C%5Cdark.css%22%2C%22ids%22%3A%5B%5D%7D&modules=%7B%22request%22%3A%22C%3A%5C%5CUsers%5C%5CGolphin%20Anno%5C%5COneDrive%5C%5CDesktop%5C%5Chackthon%5C%5Cproject%201%5C%5Csrc%5C%5Clib%5C%5Ctheme%5C%5Cchunks%5C%5Chigh-contrast.css%22%2C%22ids%22%3A%5B%5D%7D&modules=%7B%22request%22%3A%22C%3A%5C%5CUsers%5C%5CGolphin%20Anno%5C%5COneDrive%5C%5CDesktop%5C%5Chackthon%5C%5Cproject%201%5C%5Csrc%5C%5Clib%5C%5Ctheme%5C%5Cchunks%5C%5Clight.css%22%2C%22ids%22%3A%5B%5D%7D&server=false! ***!
+  \*****************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+/***/ (function(__unused_webpack_module, __unused_webpack_exports, __webpack_require__) {
+
+eval(__webpack_require__.ts("Promise.resolve(/*! import() eager */).then(__webpack_require__.bind(__webpack_require__, /*! ./src/app/globals.css */ \"(app-pages-browser)/./src/app/globals.css\"));\n;\nPromise.resolve(/*! import() eager */).then(__webpack_require__.bind(__webpack_require__, /*! ./src/lib/theme/chunks/dark.css */ \"(app-pages-browser)/./src/lib/theme/chunks/dark.css\"));\n;\nPromise.resolve(/*! import() eager */).then(__webpack_require__.bind(__webpack_require__, /*! ./src/lib/theme/chunks/high-contrast.css */ \"(app-pages-browser)/./src/lib/theme/chunks/high-contrast.css\"));\n;\nPromise.resolve(/*! import() eager */).then(__webpack_require__.bind(__webpack_require__, /*! ./src/lib/theme/chunks/light.css */ \"(app-pages-browser)/./src/lib/theme/chunks/light.css\"));\n//# sourceURL=[module]\n//# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJmaWxlIjoiKGFwcC1wYWdlcy1icm93c2VyKS8uL25vZGVfbW9kdWxlcy9uZXh0L2Rpc3QvYnVpbGQvd2VicGFjay9sb2FkZXJzL25leHQtZmxpZ2h0LWNsaWVudC1lbnRyeS1sb2FkZXIuanM/bW9kdWxlcz0lN0IlMjJyZXF1ZXN0JTIyJTNBJTIyQyUzQSU1QyU1Q1VzZXJzJTVDJTVDR29scGhpbiUyMEFubm8lNUMlNUNPbmVEcml2ZSU1QyU1Q0Rlc2t0b3AlNUMlNUNoYWNrdGhvbiU1QyU1Q3Byb2plY3QlMjAxJTVDJTVDc3JjJTVDJTVDYXBwJTVDJTVDZ2xvYmFscy5jc3MlMjIlMkMlMjJpZHMlMjIlM0ElNUIlNUQlN0QmbW9kdWxlcz0lN0IlMjJyZXF1ZXN0JTIyJTNBJTIyQyUzQSU1QyU1Q1VzZXJzJTVDJTVDR29scGhpbiUyMEFubm8lNUMlNUNPbmVEcml2ZSU1QyU1Q0Rlc2t0b3AlNUMlNUNoYWNrdGhvbiU1QyU1Q3Byb2plY3QlMjAxJTVDJTVDc3JjJTVDJTVDbGliJTVDJTVDdGhlbWUlNUMlNUNjaHVua3MlNUMlNUNkYXJrLmNzcyUyMiUyQyUyMmlkcyUyMiUzQSU1QiU1RCU3RCZtb2R1bGVzPSU3QiUyMnJlcXVlc3QlMjIlM0ElMjJDJTNBJTVDJTVDVXNlcnMlNUMlNUNHb2xwaGluJTIwQW5ubyU1QyU1Q09uZURyaXZlJTVDJTVDRGVza3RvcCU1QyU1Q2hhY2t0aG9uJTVDJTVDcHJvamVjdCUyMDElNUMlNUNzcmMlNUMlNUNsaWIlNUMlNUN0aGVtZSU1QyU1Q2NodW5rcyU1QyU1Q2hpZ2gtY29udHJhc3QuY3NzJTIyJTJDJTIyaWRzJTIyJTNBJTVCJTVEJTdEJm1vZHVsZXM9JTdCJTIycmVxdWVzdCUyMiUzQSUyMkMlM0ElNUMlNUNVc2VycyU1QyU1Q0dvbHBoaW4lMjBBbm5vJTVDJTVDT25lRHJpdmUlNUMlNUNEZXNrdG9wJTVDJTVDaGFja3Rob24lNUMlNUNwcm9qZWN0JTIwMSU1QyU1Q3NyYyU1QyU1Q2xpYiU1QyU1Q3RoZW1lJTVDJTVDY2h1bmtzJTVDJTVDbGlnaHQuY3NzJTIyJTJDJTIyaWRzJTIyJTNBJTVCJTVEJTdEJnNlcnZlcj1mYWxzZSEiLCJtYXBwaW5ncyI6IkFBQUEsb0tBQTJIO0FBQzNIO0FBQ0Esd0xBQXVJO0FBQ3ZJO0FBQ0EsME1BQWdKO0FBQ2hKO0FBQ0EsMExBQXdJIiwic291cmNlcyI6WyJ3ZWJwYWNrOi8vX05fRS8/YTc0OCJdLCJzb3VyY2VzQ29udGVudCI6WyJpbXBvcnQoLyogd2VicGFja01vZGU6IFwiZWFnZXJcIiAqLyBcIkM6XFxcXFVzZXJzXFxcXEdvbHBoaW4gQW5ub1xcXFxPbmVEcml2ZVxcXFxEZXNrdG9wXFxcXGhhY2t0aG9uXFxcXHByb2plY3QgMVxcXFxzcmNcXFxcYXBwXFxcXGdsb2JhbHMuY3NzXCIpO1xuO1xuaW1wb3J0KC8qIHdlYnBhY2tNb2RlOiBcImVhZ2VyXCIgKi8gXCJDOlxcXFxVc2Vyc1xcXFxHb2xwaGluIEFubm9cXFxcT25lRHJpdmVcXFxcRGVza3RvcFxcXFxoYWNrdGhvblxcXFxwcm9qZWN0IDFcXFxcc3JjXFxcXGxpYlxcXFx0aGVtZVxcXFxjaHVua3NcXFxcZGFyay5jc3NcIik7XG47XG5pbXBvcnQoLyogd2VicGFja01vZGU6IFwiZWFnZXJcIiAqLyBcIkM6XFxcXFVzZXJzXFxcXEdvbHBoaW4gQW5ub1xcXFxPbmVEcml2ZVxcXFxEZXNrdG9wXFxcXGhhY2t0aG9uXFxcXHByb2plY3QgMVxcXFxzcmNcXFxcbGliXFxcXHRoZW1lXFxcXGNodW5rc1xcXFxoaWdoLWNvbnRyYXN0LmNzc1wiKTtcbjtcbmltcG9ydCgvKiB3ZWJwYWNrTW9kZTogXCJlYWdlclwiICovIFwiQzpcXFxcVXNlcnNcXFxcR29scGhpbiBBbm5vXFxcXE9uZURyaXZlXFxcXERlc2t0b3BcXFxcaGFja3Rob25cXFxccHJvamVjdCAxXFxcXHNyY1xcXFxsaWJcXFxcdGhlbWVcXFxcY2h1bmtzXFxcXGxpZ2h0LmNzc1wiKTtcbiJdLCJuYW1lcyI6W10sInNvdXJjZVJvb3QiOiIifQ==\n//# sourceURL=webpack-internal:///(app-pages-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-client-entry-loader.js?modules=%7B%22request%22%3A%22C%3A%5C%5CUsers%5C%5CGolphin%20Anno%5C%5COneDrive%5C%5CDesktop%5C%5Chackthon%5C%5Cproject%201%5C%5Csrc%5C%5Capp%5C%5Cglobals.css%22%2C%22ids%22%3A%5B%5D%7D&modules=%7B%22request%22%3A%22C%3A%5C%5CUsers%5C%5CGolphin%20Anno%5C%5COneDrive%5C%5CDesktop%5C%5Chackthon%5C%5Cproject%201%5C%5Csrc%5C%5Clib%5C%5Ctheme%5C%5Cchunks%5C%5Cdark.css%22%2C%22ids%22%3A%5B%5D%7D&modules=%7B%22request%22%3A%22C%3A%5C%5CUsers%5C%5CGolphin%20Anno%5C%5COneDrive%5C%5CDesktop%5C%5Chackthon%5C%5Cproject%201%5C%5Csrc%5C%5Clib%5C%5Ctheme%5C%5Cchunks%5C%5Chigh-contrast.css%22%2C%22ids%22%3A%5B%5D%7D&modules=%7B%22request%22%3A%22C%3A%5C%5CUsers%5C%5CGolphin%20Anno%5C%5COneDrive%5C%5CDesktop%5C%5Chackthon%5C%5Cproject%201%5C%5Csrc%5C%5Clib%5C%5Ctheme%5C%5Cchunks%5C%5Clight.css%22%2C%22ids%22%3A%5B%5D%7D&server=false!\n"));
+
+/***/ }),
+
+/***/ "(app-pages-browser)/./src/app/globals.css":
+/*!*****************************!*\
+  !*** ./src/app/globals.css ***!
+  \*****************************/
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+eval(__webpack_require__.ts("__webpack_require__.r(__webpack_exports__);\n/* harmony default export */ __webpack_exports__[\"default\"] = (\"494eb970a3d0\");\nif (true) { module.hot.accept() }\n//# sourceURL=[module]\n//# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJmaWxlIjoiKGFwcC1wYWdlcy1icm93c2VyKS8uL3NyYy9hcHAvZ2xvYmFscy5jc3MiLCJtYXBwaW5ncyI6IjtBQUFBLCtEQUFlLGNBQWM7QUFDN0IsSUFBSSxJQUFVLElBQUksaUJBQWlCIiwic291cmNlcyI6WyJ3ZWJwYWNrOi8vX05fRS8uL3NyYy9hcHAvZ2xvYmFscy5jc3M/MjBmMCJdLCJzb3VyY2VzQ29udGVudCI6WyJleHBvcnQgZGVmYXVsdCBcIjQ5NGViOTcwYTNkMFwiXG5pZiAobW9kdWxlLmhvdCkgeyBtb2R1bGUuaG90LmFjY2VwdCgpIH1cbiJdLCJuYW1lcyI6W10sInNvdXJjZVJvb3QiOiIifQ==\n//# sourceURL=webpack-internal:///(app-pages-browser)/./src/app/globals.css\n"));
+
+/***/ }),
+
+/***/ "(app-pages-browser)/./src/lib/theme/chunks/dark.css":
+/*!***************************************!*\
+  !*** ./src/lib/theme/chunks/dark.css ***!
+  \***************************************/
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+eval(__webpack_require__.ts("__webpack_require__.r(__webpack_exports__);\n/* harmony default export */ __webpack_exports__[\"default\"] = (\"4df714bfa02a\");\nif (true) { module.hot.accept() }\n//# sourceURL=[module]\n//# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJmaWxlIjoiKGFwcC1wYWdlcy1icm93c2VyKS8uL3NyYy9saWIvdGhlbWUvY2h1bmtzL2RhcmsuY3NzIiwibWFwcGluZ3MiOiI7QUFBQSwrREFBZSxjQUFjO0FBQzdCLElBQUksSUFBVSxJQUFJLGlCQUFpQiIsInNvdXJjZXMiOlsid2VicGFjazovL19OX0UvLi9zcmMvbGliL3RoZW1lL2NodW5rcy9kYXJrLmNzcz81MTgxIl0sInNvdXJjZXNDb250ZW50IjpbImV4cG9ydCBkZWZhdWx0IFwiNGRmNzE0YmZhMDJhXCJcbmlmIChtb2R1bGUuaG90KSB7IG1vZHVsZS5ob3QuYWNjZXB0KCkgfVxuIl0sIm5hbWVzIjpbXSwic291cmNlUm9vdCI6IiJ9\n//# sourceURL=webpack-internal:///(app-pages-browser)/./src/lib/theme/chunks/dark.css\n"));
+
+/***/ }),
+
+/***/ "(app-pages-browser)/./src/lib/theme/chunks/high-contrast.css":
+/*!************************************************!*\
+  !*** ./src/lib/theme/chunks/high-contrast.css ***!
+  \************************************************/
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+eval(__webpack_require__.ts("__webpack_require__.r(__webpack_exports__);\n/* harmony default export */ __webpack_exports__[\"default\"] = (\"8b5f335931eb\");\nif (true) { module.hot.accept() }\n//# sourceURL=[module]\n//# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJmaWxlIjoiKGFwcC1wYWdlcy1icm93c2VyKS8uL3NyYy9saWIvdGhlbWUvY2h1bmtzL2hpZ2gtY29udHJhc3QuY3NzIiwibWFwcGluZ3MiOiI7QUFBQSwrREFBZSxjQUFjO0FBQzdCLElBQUksSUFBVSxJQUFJLGlCQUFpQiIsInNvdXJjZXMiOlsid2VicGFjazovL19OX0UvLi9zcmMvbGliL3RoZW1lL2NodW5rcy9oaWdoLWNvbnRyYXN0LmNzcz80YjA3Il0sInNvdXJjZXNDb250ZW50IjpbImV4cG9ydCBkZWZhdWx0IFwiOGI1ZjMzNTkzMWViXCJcbmlmIChtb2R1bGUuaG90KSB7IG1vZHVsZS5ob3QuYWNjZXB0KCkgfVxuIl0sIm5hbWVzIjpbXSwic291cmNlUm9vdCI6IiJ9\n//# sourceURL=webpack-internal:///(app-pages-browser)/./src/lib/theme/chunks/high-contrast.css\n"));
+
+/***/ }),
+
+/***/ "(app-pages-browser)/./src/lib/theme/chunks/light.css":
+/*!****************************************!*\
+  !*** ./src/lib/theme/chunks/light.css ***!
+  \****************************************/
+/***/ (function(module, __webpack_exports__, __webpack_require__) {
+
+"use strict";
+eval(__webpack_require__.ts("__webpack_require__.r(__webpack_exports__);\n/* harmony default export */ __webpack_exports__[\"default\"] = (\"6155a5b54f59\");\nif (true) { module.hot.accept() }\n//# sourceURL=[module]\n//# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJmaWxlIjoiKGFwcC1wYWdlcy1icm93c2VyKS8uL3NyYy9saWIvdGhlbWUvY2h1bmtzL2xpZ2h0LmNzcyIsIm1hcHBpbmdzIjoiO0FBQUEsK0RBQWUsY0FBYztBQUM3QixJQUFJLElBQVUsSUFBSSxpQkFBaUIiLCJzb3VyY2VzIjpbIndlYnBhY2s6Ly9fTl9FLy4vc3JjL2xpYi90aGVtZS9jaHVua3MvbGlnaHQuY3NzPzAxM2UiXSwic291cmNlc0NvbnRlbnQiOlsiZXhwb3J0IGRlZmF1bHQgXCI2MTU1YTViNTRmNTlcIlxuaWYgKG1vZHVsZS5ob3QpIHsgbW9kdWxlLmhvdC5hY2NlcHQoKSB9XG4iXSwibmFtZXMiOltdLCJzb3VyY2VSb290IjoiIn0=\n//# sourceURL=webpack-internal:///(app-pages-browser)/./src/lib/theme/chunks/light.css\n"));
+
+/***/ })
+
+},
+/******/ function(__webpack_require__) { // webpackRuntimeModules
+/******/ var __webpack_exec__ = function(moduleId) { return __webpack_require__(__webpack_require__.s = moduleId); }
+/******/ __webpack_require__.O(0, ["main-app"], function() { return __webpack_exec__("(app-pages-browser)/./node_modules/next/dist/build/webpack/loaders/next-flight-client-entry-loader.js?modules=%7B%22request%22%3A%22C%3A%5C%5CUsers%5C%5CGolphin%20Anno%5C%5COneDrive%5C%5CDesktop%5C%5Chackthon%5C%5Cproject%201%5C%5Csrc%5C%5Capp%5C%5Cglobals.css%22%2C%22ids%22%3A%5B%5D%7D&modules=%7B%22request%22%3A%22C%3A%5C%5CUsers%5C%5CGolphin%20Anno%5C%5COneDrive%5C%5CDesktop%5C%5Chackthon%5C%5Cproject%201%5C%5Csrc%5C%5Clib%5C%5Ctheme%5C%5Cchunks%5C%5Cdark.css%22%2C%22ids%22%3A%5B%5D%7D&modules=%7B%22request%22%3A%22C%3A%5C%5CUsers%5C%5CGolphin%20Anno%5C%5COneDrive%5C%5CDesktop%5C%5Chackthon%5C%5Cproject%201%5C%5Csrc%5C%5Clib%5C%5Ctheme%5C%5Cchunks%5C%5Chigh-contrast.css%22%2C%22ids%22%3A%5B%5D%7D&modules=%7B%22request%22%3A%22C%3A%5C%5CUsers%5C%5CGolphin%20Anno%5C%5COneDrive%5C%5CDesktop%5C%5Chackthon%5C%5Cproject%201%5C%5Csrc%5C%5Clib%5C%5Ctheme%5C%5Cchunks%5C%5Clight.css%22%2C%22ids%22%3A%5B%5D%7D&server=false!"); });
+/******/ var __webpack_exports__ = __webpack_require__.O();
+/******/ _N_E = __webpack_exports__;
+/******/ }
+]);

@@ -1,0 +1,49 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Helper functions for secure authorization & schema validation
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    function isAdmin() {
+      return isAuthenticated() &&
+        (request.auth.token.role == 'admin' ||
+         request.auth.token.email.matches('.*@cineverse[.]app$'));
+    }
+
+    function isValidActorData(data) {
+      return data.keys().hasAll(['slug', 'name', 'nationality', 'dateOfBirth', 'credits']) &&
+        data.slug is string &&
+        data.name is string &&
+        data.slug.size() > 0 &&
+        data.credits is list;
+    }
+
+    // Public read for actors catalog; restricted write only to verified Admins
+    match /actors/{actorId} {
+      allow read: if true;
+      allow create, update: if isAdmin() && isValidActorData(request.resource.data);
+      allow delete: if isAdmin();
+    }
+
+    // Public read for movies metadata; restricted write only to verified Admins
+    match /movies/{movieId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    // Awards collection
+    match /awards/{awardId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    // Deny all other access by default (Principle of least privilege)
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
+

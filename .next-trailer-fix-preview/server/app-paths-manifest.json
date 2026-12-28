@@ -1,0 +1,9 @@
+{
+  "/api/images/signed/route": "app/api/images/signed/route.js",
+  "/api/telemetry/route": "app/api/telemetry/route.js",
+  "/[locale]/page": "app/[locale]/page.js",
+  "/[locale]/experience/page": "app/[locale]/experience/page.js",
+  "/[locale]/actors/page": "app/[locale]/actors/page.js",
+  "/[locale]/movies/[slug]/page": "app/[locale]/movies/[slug]/page.js",
+  "/[locale]/actors/[slug]/page": "app/[locale]/actors/[slug]/page.js"
+}

@@ -1,0 +1,38 @@
+/* Lazy-loaded Light Theme Chunk */
+html[data-resolved-theme="light"] .theme-surface-card,
+[data-theme-override="light"] {
+  --bg-primary: #F8FAFC;
+  --bg-secondary: #FFFFFF;
+  --bg-surface: #FFFFFF;
+  --bg-surface-raised: #F1F5F9;
+  --border-subtle: #E2E8F0;
+  --border-primary: #CBD5E1;
+  --text-primary: #0F172A;
+  --text-secondary: #334155;
+  --text-muted: #475569;
+  color-scheme: light;
+}
+
+[data-theme-override="light"] {
+  background-color: #FFFFFF !important;
+  border-color: #E2E8F0 !important;
+  color: #0F172A !important;
+}
+
+[data-theme-override="light"] h1,
+[data-theme-override="light"] h2,
+[data-theme-override="light"] h3,
+[data-theme-override="light"] h4 {
+  color: #0F172A !important;
+}
+
+[data-theme-override="light"] p,
+[data-theme-override="light"] li {
+  color: #334155 !important;
+}
+
+html[data-resolved-theme="light"] .theme-surface-card {
+  background-color: #FFFFFF !important;
+  border-color: #CBD5E1 !important;
+  color: #0F172A !important;
+}
